@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For Happiness, from Hassan</title>
+<link rel="stylesheet" href="style.css">
+<script src="letters.js" defer></script>
+</head>
+<body class="happiness">
+<main>
+  <figure><img src="portrait.jpeg" alt="Happiness smiling in a red dress beside Hassan"></figure>
+  <article aria-labelledby="title">
+    <p class="from">A little love from Hassan</p>
+    <h1 id="title">Happiness<span>.</span></h1>
+    <p class="intro">For the moments I wish I could lean over, kiss you, and tell you exactly what I’m thinking.</p>
+    <div class="letters" aria-label="Letters from Hassan">
+      <button data-note="0"><span aria-hidden="true">✉</span>When you need a smile</button>
+      <button data-note="1"><span aria-hidden="true">✉</span>When you wish I was there</button>
+      <button data-note="2"><span aria-hidden="true">✉</span>When you want to feel loved</button>
+    </div>
+    <div class="kiss-row">
+      <button class="kiss" type="button"><span class="face" aria-hidden="true">😚</span> A kiss from Hassan</button>
+      <div class="hearts" aria-hidden="true"></div>
+      <span class="status" role="status"></span>
+    </div>
+  </article>
+</main>
+<dialog aria-labelledby="note-title">
+  <form method="dialog"><button class="close" aria-label="Close letter" autofocus>×</button></form>
+  <p class="from">Dear Happiness,</p>
+  <h2 id="note-title"></h2>
+  <p class="note"></p>
+  <p class="signature">With love,<br>Hassan</p>
+</dialog>
+</body>
+</html>
